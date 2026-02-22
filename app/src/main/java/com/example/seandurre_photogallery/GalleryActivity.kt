@@ -5,7 +5,9 @@ import android.os.Bundle
 import android.widget.AdapterView
 import android.widget.GridView
 import androidx.appcompat.app.AppCompatActivity
-
+//Sean Durre
+//PA 4.4
+//2/21/2022
 class GalleryActivity : AppCompatActivity() {
 
     private lateinit var imgGrid: GridView
