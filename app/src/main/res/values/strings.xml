@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Sean Durre - Photo Gallery</string>
+    <string name="taven_img">Image of Taven drinking coffee</string>
+    <string name="elias_king_img">Image of Elias in a King outfit</string>
+    <string name="wife_taven_img">Image of my wife and Taven together</string>
+    <string name="elias_taven_img">Elias and Taven having fun</string>
+    <string name="dogs_img">Image of two huskies in snow</string>
+    <string name="elias_img">Image of Elias with a cookie</string>
+</resources>
